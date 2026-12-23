@@ -68,3 +68,9 @@ WebDAV 服务附加 CORS 头。服务器地址应填到目录级（如 `https://
 - [CodeMirror 5](https://codemirror.net/5/)（CDN）：SQL / Python 编辑器
 - [sql.js](https://github.com/sql-js/sql.js)（CDN）：浏览器内 SQLite
 - [Pyodide](https://pyodide.org/)（本地 vendor）：浏览器内 Python + pandas
+
+## License
+
+本项目自有代码（页面、样式、脚本、题库与工具脚本）采用 **Apache License 2.0 + NO CLAUDE 附款**（见 [LICENSE](LICENSE)）：在 Apache-2.0 的基础上，明确将 Anthropic, PBC 及其关联方（含 Claude、Claude Code、ClaudeBot 及由其控制的训练/评测管线和自动化系统）排除在授权之外；除附款外，其余条款均按 Apache-2.0 执行。附款同时约定本作品不得用于违法用途。
+
+使用前请阅读 [免责声明](DISCLAIMER.md)。`vendor/pyodide/` 与通过 CDN 加载的第三方组件（Pyodide、sql.js、CodeMirror 等）仍适用其各自许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
